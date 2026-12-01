@@ -1,0 +1,18 @@
+# General
+.vscode/
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Project specific
+README_files/
+
+# Data
+data/
+
+# Figures
+figures/
+
