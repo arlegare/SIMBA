@@ -3,8 +3,9 @@
 
 ---
 
-SIMBA is a Python library designed for the numerical simulation of brain activity models and the analysis of the relationship between structural connectivity (SC) and functional connectivity (FC).
-SIMBA currently focuses on the Kuramoto model, but will eventually support other models.
+SIMBA is an open-source Python library for the numerical simulation and analysis of dynamical processes on complex networks, with particular applications to network neuroscience and structure–function relationships. It provides tools for simulating coupled oscillator systems and investigating how connectivity shapes emergent collective dynamics.
+
+SIMBA currently focuses on the Kuramoto model and related phase-oscillator systems, with support for additional dynamical models planned in future releases.
 
 <div align="center">
  <img src="simba/logo_SIMBA_v1.png" alt="SIMBA Logo" width="300"/>
@@ -25,7 +26,7 @@ This directory contains the source code for the SIMBA library.
 | **`run_simulations_kuramoto.py`** | Specific routines for running simulations of the Kuramoto model. |
 
 ### `notebooks/` directory
-This directory contains the specific code used for the manuscript *Analytical prediction of correlations from connectivity in phase-oscillator networks* by A. Légaré, et al. (2026). These notebooks show the usage of SIMBA for simulating the Kuramoto model and analyzing the relationship between structural and functional connectivity.
+This directory contains the specific code used to reproduce the numerical results reported in *Analytical prediction of correlations from connectivity in phase-oscillator networks* (A. P. Légaré et al., 2026), available on arXiv: https://doi.org/10.48550/arXiv.2612.02251. The examples demonstrate the use of SIMBA for simulating networks of Kuramoto oscillators and for analyzing structure–correlation relationships in empirical and synthetic networks.
 
 | File | Description |
 | :--- | :--- |
