@@ -39,11 +39,11 @@ This directory contains the specific code used for the manuscript *Analytical pr
 
 ## About
 
-SIMBA is being developed as part of **Arthur Légaré's M.Sc. research project in Physics** at Université Laval, building on work initiated in 2023. The project is supervised by [Patrick Desrosiers](https://github.com/pdesrosiers) ([Dynamica Lab](https://github.com/DynamicaLab)), co-supervised by **Nicolas Doyon**, and conducted in collaboration with **Antoine Légaré**.
+SIMBA is being developed as part of **Arthur P. Légaré's M.Sc. research project in Physics** at Université Laval, building on work initiated in 2023. The project is supervised by [Patrick Desrosiers](https://github.com/pdesrosiers) ([Dynamica Lab](https://github.com/DynamicaLab)), co-supervised by **Nicolas Doyon**, and conducted in collaboration with **Antoine Légaré**.
 
 ## Funding
 
-A.L. acknowledges financial support from:
+A.P.L. acknowledges financial support from:
 
 - **Fonds de recherche du Québec (FRQ)** (DOI: 10.69777/2010560);
 - **UNIQUE Centre** (Excellence Scholarship);
@@ -52,7 +52,7 @@ A.L. acknowledges financial support from:
 
 ## Affiliations
 
-- **Arthur Légaré** — Département de physique, de génie physique et d'optique, Université Laval, Québec, Canada; CIMMUL, Dynamica Lab.
+- **Arthur P. Légaré** — Département de physique, de génie physique et d'optique, Université Laval, Québec, Canada; CIMMUL, Dynamica Lab.
 - **Antoine Légaré** — Département de biochimie, de microbiologie et de bio-informatique, Université Laval, Québec, Canada; CERVO Brain Research Centre, Dynamica Lab.
 - **Nicolas Doyon** — Département de mathématiques et de statistique, Université Laval, Québec, Canada; CERVO Brain Research Centre; CIMMUL.
 - **Patrick Desrosiers** — Département de physique, de génie physique et d'optique, Université Laval, Québec, Canada; CERVO Brain Research Centre; CIMMUL; Dynamica Lab.
